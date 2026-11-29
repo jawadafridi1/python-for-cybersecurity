@@ -24,7 +24,7 @@ practice and practical projects for learning:
 | Lesson | Topic | Status |
 |---|---|---|
 | 01 | Introduction to Python | Completed |
-| 02 | Variables and Data Types | In Progress |
+| 02 | Variables and Data Types | Completed |
 | 03 | Operators and Input | Upcoming |
 | 04 | Conditional Statements | Upcoming |
 | 05 | Loops | Upcoming |
